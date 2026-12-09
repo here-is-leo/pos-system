@@ -53,7 +53,7 @@
          │      :8080        │ │     :3000     │ │       :3001        │
          └───────────────────┘ └───────────────┘ └────────────────────┘
 ```
-
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/here-is-leo/pos-system?utm_source=readme&utm_medium=badge)
 <table>
 <tr>
 <td width="25%" valign="top">
